@@ -1,5 +1,3 @@
-# Providing a Lua File
-
 Midea devices use Lua files to describe parts of their device protocol and capabilities. These files can be useful when debugging a device, investigating unsupported features, or contributing new device implementations to **midea-local**.
 
 There are two ways to obtain the Lua file:
